@@ -133,6 +133,19 @@
                 <label for="comment">Escreva sua opinião:</label>
                 <textarea id="comment" name="userComment" placeholder="Digite aqui..." maxlength="400"></textarea>
             </fieldset>
+
+            <fieldset>
+                <legend>Confirmações</legend>
+
+                <input type="checkbox" name="userLgpd" id="userLgpdTerm" value="accepted" required>
+                <label for="userLgpdTerm">Eu aceito participar da pesquisa</label><br>
+
+                <input type="checkbox" name="userGetResult" id="getResult" value="accepted">
+                <label for="getResult">Desejo receber o resultado por e-mail</label><br>
+
+            </fieldset>
+
+            <button type="reset">Limpar</button>
             <button type="submit">Enviar</button>
         </form>
     </section>
