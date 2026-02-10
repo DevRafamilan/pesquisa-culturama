@@ -6,6 +6,35 @@
     <title>Pesquisa Culturama</title>
 </head>
 <body>
-    
+    <header>
+        <h1>Pesquisa online</h1>
+    </header>
+    <section>
+        <form action="" method="get">
+            <fieldset>
+                <!-- DADOS PESSOAIS -->
+                <legend>Dados Pessoais</legend>
+                <label for="userName">Nome: </label>
+                <input type="text" name="userName" required>
+                <br>
+                <label for="userAge">Idade: </label>
+                <input type="number" min="12" max="100" name="userAge" required>
+                <br>   
+                <label for="userBirthDate">Data de nascimento:</label>
+                <input type="date" name="userBirthDate">
+                <br>
+                <label for="userEmail">E-mail:</label>
+                <input type="email" name="userEmail" required>
+                <br>
+                <label for="userPhoneNumber">Telefone:</label>
+                <input type="tel" name="userPhoneNumber" pattern="[0-9]{11}" placeholder="DDD+número sem espaço ou hífen" required>
+                <br>
+                <label for="userImage">Upload de foto:</label>
+                <input type="file" accept="image/*" name="userImage">
+                <br>
+                <button type="submit">Enviar</button>
+            </fieldset>
+        </form>
+    </section>
 </body>
 </html>
