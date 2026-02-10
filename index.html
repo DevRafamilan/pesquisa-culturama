@@ -11,8 +11,7 @@
     </header>
     <section>
         <form action="" method="get">
-            <fieldset>
-                <!-- DADOS PESSOAIS -->
+            <!-- <fieldset>
                 <legend>Dados Pessoais</legend>
                 <label for="userName">Nome: </label>
                 <input type="text" name="userName" required>
@@ -33,7 +32,63 @@
                 <input type="file" accept="image/*" name="userImage">
                 <br>
                 <button type="submit">Enviar</button>
+            </fieldset> -->
+
+            <fieldset>
+                <legend>Perfil</legend>
+
+                <p>Gênero:</p>
+                <input type="radio" name="userGender" value="M">
+                <label for="userGender">Masculino</label>
+                <input type="radio" name="userGender" value="F">
+                <label for="userGender">Feminino</label>
+                <input type="radio" name="userGender" value="NF">
+                <label for="userGender">Prefiro não informar</label>
+                <br>
+
+                <label for="maritalStatus">Estado Civil:</label>
+                <select name="maritalStatus">
+                    <option value="notSelected">Selecione...</option>
+                    <option value="casado">Casado</option>
+                    <option value="solteiro">Solteiro</option>
+                    <option value="divorciado">Divorciado</option>
+                    <option value="uniao-estavel">União estável</option>
+                </select>
+
+                <label for="userState">Estado: </label>
+                <select name="userState" required>
+                    <option value="AC">AC</option>
+                    <option value="AL">AL</option>
+                    <option value="AP">AP</option>
+                    <option value="AM">AM</option>
+                    <option value="BA">BA</option>
+                    <option value="CE">CE</option>
+                    <option value="DF">DF</option>
+                    <option value="ES">ES</option>
+                    <option value="GO">GO</option>
+                    <option value="MA">MA</option>
+                    <option value="MS">MS</option>
+                    <option value="MT">MT</option>
+                    <option value="MG">MG</option>
+                    <option value="PA">PA</option>
+                    <option value="PB">PB</option>
+                    <option value="PR">PR</option>
+                    <option value="PE">PE</option>
+                    <option value="PI">PI</option>
+                    <option value="RJ">RJ</option>
+                    <option value="RN">RN</option>
+                    <option value="RS">RS</option>
+                    <option value="RO">RO</option>
+                    <option value="RR">RR</option>
+                    <option value="SC">SC</option>
+                    <option value="SP">SP</option>
+                    <option value="SE">SE</option>
+                    <option value="TO">TO</option>
+                </select>
+                <label for="userCity">Cidade: </label>
+                <input type="text" name="userCity" required>
             </fieldset>
+            <button type="submit">Enviar</button>
         </form>
     </section>
 </body>
